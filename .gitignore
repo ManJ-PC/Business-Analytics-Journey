@@ -16,3 +16,6 @@ __pycache__/
 .DS_Store
 .vscode/
 
+# Comandos Úteis
+# pip cache purge
+# rm -rf ~/.cache/huggingface /tmp/*
